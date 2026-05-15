@@ -141,3 +141,4 @@ C:\Users\LENOVO\Documents\Campus\net\CleanShop2026\Api\bin\Debug\net10.0\zh-Hant
 C:\Users\LENOVO\Documents\Campus\net\CleanShop2026\Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\LENOVO\Documents\Campus\net\CleanShop2026\Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\LENOVO\Documents\Campus\net\CleanShop2026\Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\LENOVO\Documents\Campus\net\CleanShop2026\Api\obj\Debug\net10.0\Api.sourcelink.json
