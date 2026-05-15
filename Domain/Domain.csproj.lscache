@@ -56,7 +56,11 @@ TemporaryDependencyNodeTargetIdentifier=net10.0
 [sourceFiles]
 Class1.cs
 Common/BaseEntity.cs
-Entities/Products/Product.cs
+Entities/
+ Member/Member.cs
+ MemberRols/MemberRols.cs
+ Products/Product.cs
+ Rol/Rol.cs
 Enums/
  OrderStatus.cs
  PaymentStatus.cs

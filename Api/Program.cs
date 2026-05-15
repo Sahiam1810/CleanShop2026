@@ -15,6 +15,7 @@ builder.Services.ConfigureCors();
 builder.Services.AddApplicationServices();
 builder.Services.AddMapsterConfiguration();
 builder.Services.AddInfrastructureServices(builder.Configuration);
+builder.Services.AddCustomRateLimiter(); // inyeccion
 
 var app = builder.Build();
 
@@ -27,7 +28,7 @@ if (app.Environment.IsDevelopment())
 }
 app.UseCors("CorsPolicy");
 app.UseHttpsRedirection();
-
+app.UseRateLimiter();
 app.UseAuthorization();
 
 app.MapControllers();
